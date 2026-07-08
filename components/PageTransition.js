@@ -1,0 +1,1 @@
+import{j as i,l as a}from"../assets/proxy.js";function l({children:t}){return i.jsx(a.div,{initial:{opacity:0,y:20,filter:"blur(10px)"},animate:{opacity:1,y:0,filter:"blur(0px)"},exit:{opacity:0,y:-20,filter:"blur(10px)"},transition:{duration:.6,ease:[.22,1,.36,1]},className:"w-full h-full pt-24 pb-12 px-6 md:px-12 max-w-7xl mx-auto",children:t})}export{l as P};
